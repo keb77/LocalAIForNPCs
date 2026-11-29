@@ -7,7 +7,7 @@ Includes **ASR**, **LLM (with optional RAG)**, **TTS**, and **LipSync** capabili
 
 ## Demo
 
-<!-- Demo video: drag the .mp4 into this file in GitHub's web editor and paste the generated link on the line below. -->
+https://github.com/user-attachments/assets/648c0622-a9a1-42ba-93a0-6e3ad43ccc0f
 
 ---
 
