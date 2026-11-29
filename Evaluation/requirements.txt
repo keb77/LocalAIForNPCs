@@ -1,0 +1,7 @@
+requests>=2.31
+numpy>=1.24
+jiwer>=3.0              # WER / CER
+whisper-normalizer>=1.0 # English text normalisation used for LibriSpeech WER
+soundfile>=0.12         # only to read .flac durations (LibriSpeech); WAV needs nothing
+# optional, per-process VRAM tracking (--gpu-pid); total GPU memory also works through nvidia-smi
+nvidia-ml-py>=12

@@ -1,0 +1,4 @@
+Category,Questions,WithGroundTruth,MeanTokenContainment
+domain,50,50,0.785
+out_of_scope,10,10,0.6
+persona,10,0,

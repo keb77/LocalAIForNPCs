@@ -1,0 +1,28 @@
+{
+  "script": "lipsync",
+  "timestamp": "2026-11-23T21:28:37",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "args": {
+    "audio_dir": "G:\\Epic Games\\UnrealEngine\\Paper\\LocalAIForNPCs\\Evaluation\\results\\tts_audio",
+    "inputs": "G:\\Epic Games\\UnrealEngine\\Paper\\LocalAIForNPCs\\Evaluation\\data\\tts_inputs.txt",
+    "voice": "am_michael",
+    "warmup": 2,
+    "limit": 0,
+    "host": "127.0.0.1",
+    "lipsync_port": 5000,
+    "tts_port": 8880,
+    "out_dir": "G:\\Epic Games\\UnrealEngine\\Paper\\LocalAIForNPCs\\Evaluation\\results",
+    "tag": "neurosync",
+    "note": "",
+    "gpu_pid": []
+  },
+  "files": 300,
+  "blendshape_dims": [
+    68
+  ],
+  "invalid_files": 0,
+  "fit_ms_per_audio_second": 102.66,
+  "fit_intercept_ms": 112.84,
+  "gpu_monitor": "unavailable (no NVIDIA GPU / nvidia-smi / pynvml found)"
+}

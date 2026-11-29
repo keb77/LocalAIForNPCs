@@ -1,0 +1,22 @@
+{
+  "script": "asr",
+  "timestamp": "2026-11-24T21:12:33",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "args": {
+    "dataset": "G:\\Epic Games\\UnrealEngine\\Paper\\Tools\\asr_subset",
+    "asr_mode": "path",
+    "limit": 0,
+    "warmup": 1,
+    "host": "127.0.0.1",
+    "asr_port": 8000,
+    "out_dir": "G:\\Epic Games\\UnrealEngine\\Paper\\LocalAIForNPCs\\Evaluation\\results",
+    "tag": "whisper-large-v3-turbo-q5",
+    "note": "whisper.cpp v1.8.0 Vulkan, AMD",
+    "gpu_pid": []
+  },
+  "normalizer": "whisper_normalizer.EnglishTextNormalizer",
+  "files_total": 280,
+  "files_failed": 0,
+  "gpu_monitor": "unavailable (no NVIDIA GPU / nvidia-smi / pynvml found)"
+}

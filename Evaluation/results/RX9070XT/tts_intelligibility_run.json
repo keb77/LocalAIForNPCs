@@ -1,0 +1,29 @@
+{
+  "script": "tts",
+  "timestamp": "2026-11-24T21:24:59",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "args": {
+    "inputs": "G:\\Epic Games\\UnrealEngine\\Paper\\LocalAIForNPCs\\Evaluation\\data\\tts_inputs.txt",
+    "voice": [
+      "af_bella",
+      "am_michael"
+    ],
+    "audio_dir": "G:\\Epic Games\\UnrealEngine\\Paper\\LocalAIForNPCs\\Evaluation\\results\\tts_audio",
+    "warmup": 1,
+    "limit": 0,
+    "intelligibility": true,
+    "asr_mode": "path",
+    "nisqa_dir": null,
+    "nisqa_python": "G:\\Epic Games\\UnrealEngine\\Paper\\Tools\\venv\\Scripts\\python.exe",
+    "host": "127.0.0.1",
+    "tts_port": 8880,
+    "asr_port": 8000,
+    "out_dir": "G:\\Epic Games\\UnrealEngine\\Paper\\LocalAIForNPCs\\Evaluation\\results",
+    "tag": null,
+    "note": "",
+    "gpu_pid": []
+  },
+  "audio_dir": "G:\\Epic Games\\UnrealEngine\\Paper\\LocalAIForNPCs\\Evaluation\\results\\tts_audio",
+  "gpu_monitor": "unavailable (no NVIDIA GPU / nvidia-smi / pynvml found)"
+}
